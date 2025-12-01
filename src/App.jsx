@@ -43,7 +43,7 @@ export default function App() {
     <div style={styles.page}>
       {/* NAVBAR */}
       <nav style={styles.navbar}>
-        <div style={styles.logo}>🏥 HOSPITAL-FINDER</div>
+        <div style={styles.logo}>🏥 HOSPITAL-LOCATOR</div>
         <div style={styles.navLinks}>
           <a href="#home" style={styles.navLink}>Home</a>
           <a href="#nearby" style={styles.navLink}>Nearby</a>
@@ -118,20 +118,28 @@ const styles = {
   logo: { fontSize: "22px", fontWeight: "bold", color: "#00897b" },
   navLinks: { display: "flex", gap: "25px" },
   navLink: { fontSize: "16px", color: "#444", textDecoration: "none" },
-  hero: { background: "linear-gradient(to right, #00897b, #00695c)", color: "white",
-          textAlign: "center", padding: "100px 20px" },
+  hero: {
+    background: "linear-gradient(to right, #00897b, #00695c)", color: "white",
+    textAlign: "center", padding: "100px 20px"
+  },
   heroTitle: { fontSize: "45px", fontWeight: "bold", marginBottom: "15px" },
   heroText: { fontSize: "18px", opacity: 0.9, maxWidth: "700px", margin: "0 auto" },
-  results: { maxWidth: "900px", margin: "60px auto", background: "white",
-             padding: "30px", borderRadius: "12px", boxShadow: "0 2px 10px rgba(0,0,0,0.06)" },
+  results: {
+    maxWidth: "900px", margin: "60px auto", background: "white",
+    padding: "30px", borderRadius: "12px", boxShadow: "0 2px 10px rgba(0,0,0,0.06)"
+  },
   sectionTitle: { fontSize: "28px", color: "#00695c", marginBottom: "20px" },
   featuresSection: { padding: "60px 20px", textAlign: "center" },
   featuresTitle: { fontSize: "35px", color: "#00897b" },
   featuresSubtitle: { color: "#555", maxWidth: "600px", margin: "10px auto 40px" },
-  featuresGrid: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
-                  gap: "25px", maxWidth: "1100px", margin: "0 auto" },
-  featureBox: { background: "white", padding: "25px", borderRadius: "12px",
-                boxShadow: "0 2px 6px rgba(0,0,0,0.06)", textAlign: "center" },
+  featuresGrid: {
+    display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
+    gap: "25px", maxWidth: "1100px", margin: "0 auto"
+  },
+  featureBox: {
+    background: "white", padding: "25px", borderRadius: "12px",
+    boxShadow: "0 2px 6px rgba(0,0,0,0.06)", textAlign: "center"
+  },
   featureTitle: { marginTop: "15px", fontSize: "20px", color: "#333" },
   iconGreen: { fontSize: "45px", color: "#2ecc71" },
   iconBlue: { fontSize: "45px", color: "#3498db" },
